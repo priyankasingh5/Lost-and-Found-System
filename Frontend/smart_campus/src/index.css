@@ -1,0 +1,68 @@
+@import "leaflet/dist/leaflet.css";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body{
+background:#020617;
+color:white;
+font-family:sans-serif;
+}
+input, textarea {
+  background: #fff !important;
+  color: #000 !important;
+}
+
+::placeholder {
+  color: #777 !important;
+}
+
+#map {
+  height: 100vh;
+  width: 100%;
+}
+
+.settings {
+  padding: 20px;
+  background: #f5f5f5;
+  min-height: 100vh;
+}
+
+.dark {
+  background: #1e1e1e;
+  color: white;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  margin: 15px 0;
+  border-radius: 10px;
+}
+
+.dark .card {
+  background: #2c2c2c;
+}
+
+input {
+  display: block;
+  margin: 10px 0;
+  padding: 8px;
+  width: 100%;
+}
+
+button {
+  padding: 10px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+.avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+}
+
+.logout {
+  background: red;
+  color: white;
+}
